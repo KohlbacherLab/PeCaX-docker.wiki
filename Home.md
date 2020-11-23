@@ -128,4 +128,11 @@ BioGraphVisart is a web-based tool to interactively visualize networks, especial
   BioGraphVisart can also be used as standalone application via [https://localhost:3000](https://localhost:3000).
   For more details have a look at the [BioGraphVisart Documentation](https://kohlbacherlab.github.io/BioGraphVisart/documentation).
 
+# Download Results
+The ClinVAP report displayed in the tables can be downloaded in the formats JSON (can be used as input again) and PDF. Each table can be downloaded individually in the format PDF.
+
+Each single network displayed can be downloaded in the formats PDF, PNG and SVG from the BioGraphVisart interface. Additionally, the generated networks can be downloaded all together in the fromat GraphML. A .graphml-file can be used as input for BioGraphVisart as standalone application (localhost:3000). 
+
+
+
 **Disclaimer** The report created by ClinVAP is intended as a hypothesis generating framework and thus for research use only, and not for diagnostic or clinical purposes. Information provided in the report does not replace a physician's medical judgment and usage is entirely at your own risk. The providers of this resource shall in no event be liable for any direct, indirect, incidental, consequential, or exemplary damages.
