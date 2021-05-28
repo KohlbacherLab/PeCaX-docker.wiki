@@ -124,14 +124,14 @@ BioGraphVisart is a web-based tool to interactively visualize networks, especial
 
   The most common KEGG Pathways for the displayed genes can be calculated and the according genes can be grouped by them, highlighted by coloured squares.
 
-  The network can be downloaded in the file formats PDF, PNG and SVG.<br><br>
+  The network can be downloaded in the file formats PNG and SVG.<br><br>
   BioGraphVisart can also be used as standalone application via [https://localhost:3000](https://localhost:3000).
   For more details have a look at the [BioGraphVisart Documentation](https://kohlbacherlab.github.io/BioGraphVisart/documentation).
 
 # Download Results
 The ClinVAP report displayed in the tables can be downloaded in the formats JSON (can be used as input again) and PDF. Each table can be downloaded individually in the format PDF.
 
-Each single network displayed can be downloaded in the formats PDF, PNG and SVG from the BioGraphVisart interface. Additionally, the generated networks can be downloaded all together in the fromat GraphML. A .graphml-file can be used as input for BioGraphVisart as standalone application (localhost:3000). 
+Each single network displayed can be downloaded in the formats PNG and SVG from the BioGraphVisart interface. Additionally, the generated networks can be downloaded all together in the fromat GraphML. A .graphml-file can be used as input for BioGraphVisart as standalone application (localhost:3000). 
 
 
 
