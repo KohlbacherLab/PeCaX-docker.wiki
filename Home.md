@@ -9,7 +9,7 @@ A mandatory Variant Call Format (VCF) file containing somatic variant (SNV) will
 The results will be structured in a report (.json-format) and displayed in interactive tables (ClinVAP Report) once the pipeline is finished.
 An example file can be found from [here](https://github.com/KohlbacherLab/PeCaX-docker/blob/main/test_files/lung.vcf).
 ## CNV
-In addition to the SNV information, CNV information can be annalyzed and annotated. They can be given in an optional .tsv-file. An example file can be found from [here](https://github.com/KohlbacherLab/PeCaX-docker/blob/main/test_files/lung.tsv)
+In addition to the SNV information, CNV information can be annalyzed and annotated. They can be given in an optional .tsv-file. The file has to have the same column names as in the example file from [here](https://github.com/KohlbacherLab/PeCaX-docker/blob/main/test_files/lung.tsv).
 ## Assembly
 The human genome assembly version that was used in the original NGS pipeline while calling the variants needs to be given. The default value is GRCh37.
 ## Diagnosis
