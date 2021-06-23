@@ -105,7 +105,7 @@ The networks are enriched with drug-target information from [Drugbank](https://g
 This drug-target information is initially assembled using MyDrug (developed at the University of Tübingen, to be published) and added to the SBML4j mappings.
 Get in touch with us if you want to know more about MyDrug.
 
-Find out more about SBML4j on [GitHub] (http://github.com/kohlbacherlab/sbml4j) or get started with the pre-built docker image (docker pull thortiede/sbml4j:latest).
+Find out more about SBML4j on [GitHub](http://github.com/kohlbacherlab/sbml4j) or get started with the pre-built docker image (docker pull thortiede/sbml4j:latest).
 
 
 # BioGraphVisart
